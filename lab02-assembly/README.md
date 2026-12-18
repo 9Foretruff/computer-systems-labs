@@ -54,7 +54,7 @@ Result: 12
 
 ## Завдання 1. Отримуємо Assembly
 
-`gcc -Wall -Wextra -O0 -S arithmetic.c -o arithmetic.s` — файл має **55 рядків**, хоча в `main` лише 3 рядки логіки: крім інструкцій там директиви асемблера (`.file`, `.section`, `.cfi_*`, рядок `"Result: %d\n"` тощо).
+`gcc -Wall -Wextra -O0 -S arithmetic.c -o arithmetic.s` — файл має **55 рядків**, хоча в `main` лише 5 рядків коду: крім інструкцій там директиви асемблера (`.file`, `.section`, `.cfi_*`, рядок `"Result: %d\n"` тощо).
 
 Функція `main` (AT&T syntax за замовчуванням, директиви `.cfi_*` прибрано):
 
